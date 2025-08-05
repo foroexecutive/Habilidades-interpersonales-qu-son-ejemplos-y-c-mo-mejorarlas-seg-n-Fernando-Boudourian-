@@ -1,1 +1,4 @@
-# Habilidades-interpersonales-qu-son-ejemplos-y-c-mo-mejorarlas-seg-n-Fernando-Boudourian-
+# Habilidades-interpersonales-qu-son-ejemplos-y-cómo-mejorarlas-según-Fernando-Boudourian-
+
+Las habilidades interpersonales son esenciales para cualquier entorno profesional y personal. Son las herramientas que utilizas para interactuar con otros, y son fundamentales tanto en el trabajo como en la vida cotidiana. Estas habilidades no solo mejoran la calidad de tus relaciones laborales, sino que también pueden ser clave en tu crecimiento profesional. 
+Las habilidades interpersonales se refieren a las capacidades que tienes para comunicarte y relacionarte eficazmente con otras personas. Implican tanto la comunicación verbal como la no verbal, y cubren una amplia gama de competencias, desde escuchar activamente hasta trabajar en equipo. Estas habilidades son fundamentales en cualquier entorno laboral, ya que te permiten interactuar de manera efectiva con compañeros de trabajo, jefes y clientes.
